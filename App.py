@@ -54,72 +54,50 @@ div[data-testid="stTextArea"] textarea {
     border: none;
     padding: 10px 25px;
 }
-.st-key-brand_box div[data-baseweb="select"] > div {
-    background-color: #E3F2FD;
-    border: 2px solid #42A5F5;
-    border-radius: 10px;
-}
-.st-key-brand_box div[data-baseweb="select"] > div {
-    background-color: #E3F2FD;
-    border: 2px solid #42A5F5;
-    border-radius: 10px;
-}
-.st-key-ram_box div[data-baseweb="select"] > div {
-    background-color: #E3F2FD;
-    border: 2px solid #42A5F5;
-    border-radius: 10px;
-}
-.st-key-TS_box div[data-baseweb="select"] > div {
-    background-color: #E3F2FD;
-    border: 2px solid #42A5F5;
-    border-radius: 10px;
-}
-.st-key-res_box div[data-baseweb="select"] > div {
-    background-color: #E3F2FD;
-    border: 2px solid #42A5F5;
-    border-radius: 10px;
-}
-.st-key-hdd_box div[data-baseweb="select"] > div {
-    background-color: #E3F2FD;
-    border: 2px solid #42A5F5;
-    border-radius: 10px;
-}
-.st-key-gpu_box div[data-baseweb="select"] > div {
-    background-color: #E3F2FD;
-    border: 2px solid #42A5F5;
-    border-radius: 10px;
+
+/* BLUE SELECTBOXES */
+
+.st-key-brand_box [data-baseweb="select"] > div,
+.st-key-ram_box [data-baseweb="select"] > div,
+.st-key-TS_box [data-baseweb="select"] > div,
+.st-key-res_box [data-baseweb="select"] > div,
+.st-key-hdd_box [data-baseweb="select"] > div,
+.st-key-gpu_box [data-baseweb="select"] > div {
+
+    background-color: #E3F2FD !important;
+    border: 2px solid #42A5F5 !important;
+    border-radius: 10px !important;
 }
 
-.st-key-type_box div[data-baseweb="select"] > div {
-    background-color: #F3E5F5;
-    border: 2px solid #BA68C8;
-    border-radius: 10px;
+/* PURPLE SELECTBOXES */
+
+.st-key-type_box [data-baseweb="select"] > div,
+.st-key-ips_box [data-baseweb="select"] > div,
+.st-key-cpu_box [data-baseweb="select"] > div,
+.st-key-ssd_box [data-baseweb="select"] > div,
+.st-key-os_box [data-baseweb="select"] > div {
+
+    background-color: #F3E5F5 !important;
+    border: 2px solid #BA68C8 !important;
+    border-radius: 10px !important;
 }
-.st-key-wt_box input {
-    background-color: #F3E5F5;
-    border: 2px solid #BA68C8;
-    border-radius: 10px;
+
+/* SELECTBOX TEXT */
+
+.st-key-brand_box [data-baseweb="select"],
+.st-key-ram_box [data-baseweb="select"],
+.st-key-TS_box [data-baseweb="select"],
+.st-key-res_box [data-baseweb="select"],
+.st-key-hdd_box [data-baseweb="select"],
+.st-key-gpu_box [data-baseweb="select"],
+.st-key-type_box [data-baseweb="select"],
+.st-key-ips_box [data-baseweb="select"],
+.st-key-cpu_box [data-baseweb="select"],
+.st-key-ssd_box [data-baseweb="select"],
+.st-key-os_box [data-baseweb="select"] {
+    color: #333333 !important;
 }
-.st-key-ips_box div[data-baseweb="select"] > div {
-    background-color: #F3E5F5;
-    border: 2px solid #BA68C8;
-    border-radius: 10px;
-}
-.st-key-cpu_box div[data-baseweb="select"] > div {
-    background-color: #F3E5F5;
-    border: 2px solid #BA68C8;
-    border-radius: 10px;
-}
-.st-key-ssd_box div[data-baseweb="select"] > div {
-    background-color: #F3E5F5;
-    border: 2px solid #BA68C8;
-    border-radius: 10px;
-}
-.st-key-os_box div[data-baseweb="select"] > div {
-    background-color: #F3E5F5;
-    border: 2px solid #BA68C8;
-    border-radius: 10px;
-}
+
 /* Hide Deploy button */
 .stDeployButton {
     display: none;
